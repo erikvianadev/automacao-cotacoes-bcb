@@ -189,17 +189,6 @@ O frontend consome diretamente a API.
 
 ---
 
-# 🎯 Roadmap
-
-* [x] Redis cache
-* [x] Worker automático
-* [x] Docker
-* [x] Swagger docs
-* [x] Testes automatizados
-* [x] Deploy
-
----
-
 # 👨‍💻 Autor
 
 Erik Viana
@@ -208,7 +197,3 @@ GitHub:
 https://github.com/erikvianadev
 
 ---
-
-# 📄 Licença
-
-MIT

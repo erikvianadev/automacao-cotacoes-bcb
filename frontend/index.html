@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cotações BCB</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <main class="container loading" id="dashboard">
+        <h1 class="title">Cotações</h1>
+        <p class="subtitle">Acompanhe USD e EUR em tempo real em um painel simples e moderno.</p>
+
+        <section class="grid" aria-label="Cotações de moedas">
+            <article class="card">
+                <span class="label">USD / BRL</span>
+                <div id="usd" class="value">--</div>
+            </article>
+
+            <article class="card">
+                <span class="label">EUR / BRL</span>
+                <div id="eur" class="value">--</div>
+            </article>
+        </section>
+
+        <button class="button" id="refreshButton" type="button">Atualizar cotações</button>
+    </main>
+
+    <script src="app.js"></script>
+</body>
+</html>
